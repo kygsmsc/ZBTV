@@ -1,16 +1,24 @@
 {
   "lives": [
     {
-      "name": "ZBTV直播",
-      "url": "https://raw.githubusercontent.com/kygsmsc/ZBTV/main/live/live.txt",
-      "epg": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml",
+      "name": "ZBTV直播(gh-proxy)",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/kygsmsc/ZBTV/main/live/live.txt",
+      "epg": "https://gh-proxy.com/raw.githubusercontent.com/fanmingming/live/main/e.xml",
       "logo": "",
       "ua": "okhttp/3.15",
       "playerType": 1
     },
     {
-      "name": "ZBTV直播(镜像)",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/kygsmsc/ZBTV/main/live/live.txt",
+      "name": "ZBTV直播(jsDelivr)",
+      "url": "https://cdn.jsdelivr.net/gh/kygsmsc/ZBTV@main/live/live.txt",
+      "epg": "https://cdn.jsdelivr.net/gh/fanmingming/live@main/e.xml",
+      "logo": "",
+      "ua": "okhttp/3.15",
+      "playerType": 1
+    },
+    {
+      "name": "ZBTV直播(原始)",
+      "url": "https://raw.githubusercontent.com/kygsmsc/ZBTV/main/live/live.txt",
       "epg": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml",
       "logo": "",
       "ua": "okhttp/3.15",
