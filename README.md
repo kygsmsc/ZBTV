@@ -25,9 +25,9 @@ ZBTV/
 
 ## 订阅地址
 
-- 直播源 txt：`https://raw.githubusercontent.com/LIUJEI/ZBTV/main/live/live.txt`
-- 直播源 m3u：`https://raw.githubusercontent.com/LIUJEI/ZBTV/main/live/live.m3u`
-- TVBox 直播接口：`https://raw.githubusercontent.com/LIUJEI/ZBTV/main/api/live.json`
+- 直播源 txt：`https://raw.githubusercontent.com/kygsmsc/ZBTV/main/live/live.txt`
+- 直播源 m3u：`https://raw.githubusercontent.com/kygsmsc/ZBTV/main/live/live.m3u`
+- TVBox 直播接口：`https://raw.githubusercontent.com/kygsmsc/ZBTV/main/api/live.json`
 
 直连 GitHub 慢时把域名换成镜像：`https://gh-proxy.com/raw.githubusercontent.com/...`
 
