@@ -1,6 +1,6 @@
 🇨🇳魔盒首页🇨🇳,#genre#
 咪咕更新：2027/01/02 07:42,http://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$4K
-神马时间：2027/01/02 05:06,https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
+神马时间：2027/01/02 09:09,https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
 
 📡神马頻道,#genre#
 CCTV1,http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=09cf8086977a85d013f2ccb5025b7d&i=0
